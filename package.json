@@ -1,0 +1,18 @@
+{
+  "name": "tower-bridge",
+  "private": true,
+  "license": "PolyForm-Strict-1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "play": "vite build --outDir play && vite preview --outDir play --port 5173 --strictPort --bypass-lock"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  }
+}

@@ -1,0 +1,221 @@
+[
+  {
+    "id": "glass-floor",
+    "title": "The Glass Floor",
+    "date": "2014",
+    "at": [
+      -7.4,
+      42.6,
+      0
+    ],
+    "text": "You are 42 metres above the Thames, looking straight down at the road and river. Each walkway's glass floor is 11.5 metres long and made of six panels, five layers thick. Tower Bridge says every panel can bear the weight of an elephant, so step on with confidence."
+  },
+  {
+    "id": "bascules",
+    "title": "The Bascules",
+    "date": "1894",
+    "at": [
+      0,
+      9.9,
+      0
+    ],
+    "text": "This stretch of road can lift. Its two halves are called bascules, from the French for seesaw, and each is balanced on a pivot so that less energy is needed to raise it. Each weighs over 1,000 tonnes. Steam power once worked them, and they opened more than 6,000 times in the first year."
+  },
+  {
+    "id": "north-tower",
+    "title": "The North Tower",
+    "date": "Built 1886–1894",
+    "at": [
+      0,
+      21,
+      -46.9
+    ],
+    "text": "It looks like a stone castle, but underneath is steel. Over 11,000 tons of it, held together by more than 13 million rivets, frame the towers and walkways. The Cornish granite and Portland stone outside protect the metal, and the Gothic styling was meant to suit the neighbouring Tower of London."
+  },
+  {
+    "id": "walkways",
+    "title": "The High Walkways",
+    "date": "1894, reopened 1982",
+    "at": [
+      -7.4,
+      44.4,
+      -28
+    ],
+    "text": "These let people cross while the bridge was lifted below. Most preferred to wait in the street rather than climb all those stairs, so the walkways closed to the public in 1910 and stayed shut until 1982. They do another job too: they house the suspension ties that help hold up the bridge."
+  },
+  {
+    "id": "paintwork",
+    "title": "Not Always Blue",
+    "date": "1977",
+    "at": [
+      -9.3,
+      43.05,
+      16
+    ],
+    "text": "Tower Bridge says it was first painted a \"bright chocolate\" brown, said to be Queen Victoria's favourite, though one paint historian argues it began greenish blue. Before the Second World War it was painted battleship grey as camouflage. Red, white and blue arrived in 1977, for Queen Elizabeth II's Silver Jubilee."
+  },
+  {
+    "id": "white-tower",
+    "title": "The White Tower",
+    "date": "Begun about 1078",
+    "at": [
+      -155,
+      32,
+      -244
+    ],
+    "text": "The pale keep at the heart of the Tower of London was begun for William the Conqueror and was probably finished by 1100. In 1240 Henry III ordered it whitened inside and out. Look at its corners: the western turrets are square, but the north-east one is round and holds a spiral stair."
+  },
+  {
+    "id": "hms-belfast",
+    "title": "HMS Belfast",
+    "date": "Launched 1938",
+    "at": [
+      -425,
+      18,
+      51
+    ],
+    "text": "A mine broke this cruiser's keel in 1939, yet she returned to guard Arctic convoys, fight the German warship Scharnhorst and shell German guns on D-Day. She opened to the public here in 1971. Her forward guns are trained on a motorway service area about 12 miles away, to show their reach."
+  },
+  {
+    "id": "shard",
+    "title": "The Shard",
+    "date": "Viewing gallery opened 2013",
+    "at": [
+      -658,
+      230,
+      411
+    ],
+    "text": "Architect Renzo Piano took ideas from the railway lines beside the site, the masts of sailing ships and the London spires painted by Canaletto. Its angled glass is meant to reflect the sky, so it changes with the weather. At 309.6 metres, its broken tip stands far above everything nearby."
+  },
+  {
+    "id": "diving-suit",
+    "title": "Down to the Riverbed",
+    "text": "Before anything could rise, the foundations had to be dug on the bed of the Thames. Skilled divers did this dangerous work, down in murky water beneath a busy river. Halfway up the North Tower you can see a replica of a diving suit, with its heavy round helmet.",
+    "at": [
+      -4.6,
+      23.8,
+      -40.65
+    ],
+    "indoors": true
+  },
+  {
+    "id": "roof-figures",
+    "title": "Look Up: the Hidden Workers",
+    "text": "The top of the South Tower is open, so you can see right into the steelwork of the roof. Hidden up there are seven statues of workers. They honour the unsung heroes who built the bridge. Take a moment to see how many you can spot among the beams.",
+    "at": [
+      3,
+      48,
+      41.5
+    ],
+    "indoors": true
+  },
+  {
+    "id": "top-room-film",
+    "title": "Opening Day, 1894",
+    "date": "1894",
+    "text": "Pictures on the window blinds show the public celebrating the bridge's opening in July 1894, just after the official ceremony on 30 June. The bridge had taken eight years to build. Look for the hats: the crowd is packed with bowlers and caps.",
+    "at": [
+      2,
+      44,
+      -41.5
+    ],
+    "indoors": true
+  },
+  {
+    "id": "east-view",
+    "title": "Looking East",
+    "text": "This side looks down river, to the east. In the distance are the towers of Canary Wharf, once part of London's docklands. Tall sailing ships often moor on this side of the bridge. Ships like these are the reason the road below still has to lift.",
+    "at": [
+      8.8,
+      43.6,
+      0
+    ]
+  },
+  {
+    "id": "blue-line",
+    "title": "Follow the Blue Line",
+    "date": "2016",
+    "text": "This painted line leads from the South Tower to the Engine Rooms. Set into it are 80 bronze plaques, some with names and some with patterns. They remember 40 people connected with the bridge. The plaques date from 2016 and were designed with help from local school pupils.",
+    "at": [
+      4.9,
+      9.1,
+      100
+    ]
+  },
+  {
+    "id": "chains",
+    "title": "The Suspension Chains",
+    "date": "Repainted 2010",
+    "text": "The two side spans are not lifting road. They hang from great curved chains, built as deep lattice frames, with thinner rods running down to the deck. There are four chains in all. Their last full repaint, in today's blue and white, was finished in 2010.",
+    "at": [
+      9.6,
+      14,
+      95
+    ]
+  },
+  {
+    "id": "piers",
+    "title": "Standing on the Piers",
+    "date": "1886 to 1890",
+    "text": "The towers stand on two huge piers sunk into the riverbed, containing over 70,000 tons of concrete. Work on the first foundations began in 1886, and both piers were not finished until January 1890. That is about half of the whole building time.",
+    "at": [
+      13,
+      9.5,
+      -36
+    ]
+  },
+  {
+    "id": "south-abutment",
+    "title": "The Smaller Towers",
+    "text": "These shorter towers stand at the ends of the bridge, one on each bank. They are built in a similar style to the two great river towers, only smaller. The long chains run between them and the main towers, helping to carry the road you have just walked along.",
+    "at": [
+      7,
+      12,
+      139
+    ]
+  },
+  {
+    "id": "boilers",
+    "title": "Feeding the Fires",
+    "text": "This is where the power began. Coal fires heated water in these great boilers to make steam. Stokers shovelled more than 20 tonnes of coal a week. It was fiercely hot work, and they had to watch the gauges closely, because too much pressure could cause an explosion.",
+    "at": [
+      -1,
+      4.8,
+      170
+    ],
+    "indoors": true
+  },
+  {
+    "id": "pumping-engines",
+    "title": "The Steam Engines",
+    "text": "These are original Victorian engines. Steam drove pistons and the big flywheel, which worked pumps that put water under high pressure. The engines helped to lift the bridge until 1976, when electricity took over. The bright green paint was chosen by the engineer William Armstrong.",
+    "at": [
+      0,
+      4.8,
+      180.5
+    ],
+    "indoors": true
+  },
+  {
+    "id": "accumulators",
+    "title": "Stored Power",
+    "text": "These giant tanks worked rather like a battery. Water was pumped in under pressure and held, with a great weight pressing down on it. When the bridge needed to open, the weight came down and pushed the water out. There were six of these stores in all.",
+    "at": [
+      13,
+      9,
+      174
+    ],
+    "indoors": true
+  },
+  {
+    "id": "drive-engine",
+    "title": "The Drive Engine",
+    "text": "Water rushing from the accumulators turned this engine, and the engine turned a toothed wheel called a cog, which moved the road. This one is on show here, away from where it would need to be to do the job. The bridge still uses cogs to open today.",
+    "at": [
+      15,
+      4.5,
+      185.5
+    ],
+    "indoors": true
+  }
+]
