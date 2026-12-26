@@ -4,6 +4,8 @@
 
 Walk across the road, climb the towers, look down through the glass floors, or fly around the outside and see it from every angle.
 
+### [Play it in your browser](https://quadmonkey.github.io/tower-bridge/)
+
 ![Tower Bridge at sunrise, seen across the river](docs/fly.jpg)
 
 > **Free for personal and other non-commercial use.** Please don't change it, share copies or use it commercially. See [Licence](#licence).
